@@ -1,6 +1,3 @@
-<header>
-REST APIs
-</header>
 <main>
 ## 1. event
 ###/event
